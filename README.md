@@ -15,4 +15,5 @@ I work on industrial AI and robotics in Tokyo, and build software on the side: s
 | [Equis Nexus website](https://github.com/nilpost/equis-nexus-website) ([live](https://equis-nexus.com)) | Company site in four languages, with rules in code that decide which facts may be published |
 | [File Organization Toolkit](https://github.com/nilpost/file-organization-toolkit) | Finds duplicates in large cloud folders by content hash, in small batches, and never deletes |
 | [Strategy Lab](https://github.com/nilpost/strategy-lab) | Tries to reject trading strategies with costs, robustness checks and shuffled price histories |
+| [Seat View](https://github.com/nilpost/seat-view) ([live](https://seats.postiusgroup.com)) | Approximate 3D view of the stage from a seat at Tokyo Dome or Sapporo Dome |
 | [Focus Timer](https://github.com/nilpost/focus-timer) ([live](https://focus.postiusgroup.com)) | Pomodoro timer in a single HTML file |
