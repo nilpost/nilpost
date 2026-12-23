@@ -11,12 +11,12 @@
  },
  "stringsense": {
   "slug": "aa9024d1-b3be-4c35-9a00-889047912098",
-  "commit": "0147d849c4bd5c458feafb5afd71d7a33b586f49",
+  "commit": "a4e2628325ca6f74652d605f112186ebd896db9b",
   "recipe": "cdd3409b8c7a"
  },
  "jobtrack": {
   "slug": "2bdf3da1-5421-4c23-b8ae-53e6860ba84d",
-  "commit": "72bb6c11c1dca593c21b13d83975253db937cd01",
+  "commit": "30068717955a96054dec31c9b7791a3c64ee19bf",
   "recipe": "829567fabb9b"
  },
  "home-layout-studio": {
